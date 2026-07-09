@@ -504,7 +504,7 @@ body:hover #get_me{
     border-radius:15px 15px 15px 15px;
     width:295px;
     color:ghostwhite;
-    margin-top:0;
+    margin-top:-10px;
     box-shadow:4px 4px 16px #06B6D4;
 }
 html{
@@ -661,17 +661,205 @@ html{
     text-align:center;
 }
 #contact_info{
-    width:700px;
-    height:500px;
+    width:600px;
+    height:450px;
+    margin-top:30px;
+    margin-left:40px;
     border: 1px solid rgba(99, 102, 241, 0.15);
     background-color:rgba(13, 15, 39, 0.65);
     border-radius:20px;
+    display:flex;
+    flex-direction:column;
 }
 #get_in{
     margin-left:10px;
     color:white;
     display:inline-block;
+    font-size:30px;
 }
 #touch{
     color:#6366F1;
+}
+#first_p{
+    text-align:center;
+    color:white;
+    font-size:20px;
+}
+#Email_img_info{
+    margin-left:15px;
+    border-radius:50%;
+    height:50px;
+    width:50px;
+}
+#email_image{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+
+    
+}
+#Email_head{
+
+    font-size:20px;
+    font-weight:bold;
+    color:#4444ff ;
+    height:18px;
+    padding-left:10px;
+
+}
+#Email_desc{
+    color:white;
+    padding-left:10px
+
+}
+#Email_desc{
+    font-size:15px;
+}
+#email_desc_info{
+    display:inline-block;
+}
+#get_in{
+    height:50px;
+}
+#email_info{
+    display:flex;
+    flex-direction:row;
+}
+#mobile_img_info{
+    margin-left:15px;
+    border-radius:50%;
+    height:50px;
+    width:50px;
+    margin-top:25px;
+}
+#mobile_logo{
+    width:50px;
+    height:50px;
+    border-radius:50%;
+}
+#mobile_no_desc{
+    display:inline-block;
+}
+#mobile_head{
+
+    font-size:20px;
+    font-weight:bold;
+    color:#4444ff ;
+    height:18px;
+    margin-left:10px;
+
+}
+#mobile_no_desc{
+    margin-top:25px;
+    color:white;
+    margin-left:10px
+}
+#mobile_desc{
+    margin-left:10px;
+}
+#mobile_info{
+    font-size:15px;
+    display:flex;
+    flex-direction:row;
+}
+#form{
+    width:700px;
+    height:450px;
+    margin-top:30px;
+    margin-left:85px;
+    border: 1px solid rgba(99, 102, 241, 0.15);
+    background-color:rgba(13, 15, 39, 0.65);
+    border-radius:20px;
+    display:flex;
+    flex-direction:column;
+}
+#placeholder_name{
+    display:inline-block;
+    margin-left:25px;
+}
+#placeholder_email{
+    display:inline-block;
+    margin-left:15px;
+}
+#name{
+    background-color:transparent;
+    width:300px;
+    height:50px;
+    border-color: 2px solid #1e293b;
+    border-radius:15px;
+    color:#64748b;
+    font-size:20px;
+
+}
+#email{
+    background-color:transparent;
+    width:300px;
+    height:50px;
+    border-radius:15px;
+    border-color: 2px solid #1e293b;
+    color:#64748b;
+    font-size:20px;
+}
+#subject{
+    background-color:transparent;
+    width:625px;
+    height:50px;
+    border-color: 2px solid #1e293b;
+    margin-left:25px;
+    margin-top:15px;
+    border-radius:15px;
+    color:#64748b;
+    font-size:20px;
+}
+#message{
+    background-color:transparent;
+    width:625px;
+    height:100px;
+    border-color: 2px solid #1e293b;
+    margin-left:25px;
+    margin-top:15px;
+    border-radius:15px;
+    color:#64748b;
+    font-size:20px;
+}
+#send{
+    background-color:#6366f1;
+    font-size:20px;
+    font-weight:bold;
+    width:630px;
+    height:50px;
+    color:ghostwhite;
+    text-align:center;
+    justify-content:center;
+    margin-top:25px;
+    margin-left:26px;
+    border-radius:15px;
+}
+#last{
+    width:1390px;
+    height:150px;
+    margin-left:40px;
+    margin-top:10px;
+    border: 1px solid rgba(99, 102, 241, 0.15);
+    background-color:rgba(13, 15, 39, 0.65);
+    border-radius:20px;
+    display:block;
+}
+#linkdin{
+    width:43px;
+    height:43px;
+    border-radius:50%;
+    margin-left:585px;
+    display:inline-block;
+    border:none;
+}
+#github{
+    width:35px;
+    height:35px;
+    display:inline-block;
+    margin-bottom:5px;
+    border-radius:50%;
+    margin-left:20px;
+    background-color:white;
+    border:none;
 }
